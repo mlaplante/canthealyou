@@ -7,3 +7,6 @@ ignore:
   - .github
   - social-banner.html
   - social-banner-preview.png
+  - .claude
+  - mockup-option-b.html
+  - mockup-screenshots.html
